@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Send a Valentine 💌</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>💌 Send a Valentine</h1>
+
+  <p class="subtitle">Spread kindness and smiles 💖</p>
+
+  <!-- FORM -->
+  <div id="form">
+    <h3>Choose a Card</h3>
+    <div class="cards">
+      <div class="card active">💖</div>
+      <div class="card">🌹</div>
+      <div class="card">🎁</div>
+    </div>
+
+    <h3>Choose a Message</h3>
+    <select id="message">
+      <option>You are amazing! 💕</option>
+      <option>You make our school a happier place 😊</option>
+      <option>Thank you for being kind and awesome 🌟</option>
+      <option>You are a great friend 💖</option>
+      <option>Keep shining and smiling 🌈</option>
+    </select>
+
+    <input type="text" id="toName" placeholder="To: (optional)" />
+    <input type="text" id="fromName" placeholder="From: (or Anonymous)" />
+
+    <button id="sendBtn">Send Valentine 💘</button>
+  </div>
+
+  <!-- CARD DISPLAY -->
+  <div id="cardDisplay" class="hidden">
+    <div class="valentine-card">
+        <img src="logo.png" class="school-logo" alt="School Logo">
+      <div class="card-emoji" id="cardEmoji">💖</div>
+      <p class="card-message" id="cardMessage"></p>
+      <p class="card-name" id="cardTo"></p>
+      <p class="card-name" id="cardFrom"></p>
+    </div>
+
+    
+
+    <div class="actions">
+      <button onclick="window.print()">🖨 Print Card</button>
+      <button id="screenshotBtn">📸 Screenshot</button>
+      <button onclick="resetCard()">🔁 Create Another Valentine</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
