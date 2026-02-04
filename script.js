@@ -61,10 +61,19 @@ style.innerHTML = `
 `;
 document.head.appendChild(style);
 
-// SCREENSHOT (simple instruction-based)
-document.getElementById("screenshotBtn").addEventListener("click", () => {
-  alert("Tip: Use your device's screenshot feature to save your Valentine 💖");
+const saveBtn = document.getElementById("saveBtn");
+
+saveBtn.addEventListener("click", () => {
+  const card = document.querySelector(".valentine-card");
+
+  html2canvas(card).then(canvas => {
+    const link = document.createElement("a");
+    link.download = "valentine.png";
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+  });
 });
+
 
 function resetCard() {
   form.classList.remove("hidden");

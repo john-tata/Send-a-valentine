@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <title>Send a Valentine 💌</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="style.css" />
@@ -29,6 +30,13 @@
       <option>Thank you for being kind and awesome 🌟</option>
       <option>You are a great friend 💖</option>
       <option>Keep shining and smiling 🌈</option>
+      <option>Wishing you a day full of joy and love ❤️</option>
+      <option>You brighten up my day! ☀️</option>
+      <option>You're one of a kind! 🌟</option>
+      <option>Hope your day is as special as you are! 🎉</option>
+      <option>Sending you lots of hugs and smiles! 🤗</option>
+      <option>Friends like you = priceless 💕</option>
+      <option>Life’s better with you in it 🌸"</option>
     </select>
 
     <input type="text" id="toName" placeholder="To: (optional)" />
@@ -51,7 +59,7 @@
 
     <div class="actions">
       <button onclick="window.print()">🖨 Print Card</button>
-      <button id="screenshotBtn">📸 Screenshot</button>
+      <button id="saveBtn">💾 Save as Image</button>
       <button onclick="resetCard()">🔁 Create Another Valentine</button>
     </div>
   </div>
